@@ -55,3 +55,8 @@ Decisões do autor em 20/12/2026:
 - **Antes de cada novo vídeo:** conferir `decisoes-pendentes.md` e trazer
   ao autor as decisões da revisão de continuidade que afetam o episódio.
   Pedido do autor em 20/12/2026.
+- **Piloto publicado/agendado:** aprovado pelo autor em 20/12/2026 e
+  agendado para 20/12/2026 às 18:00 (America/Sao_Paulo) no canal
+  StudioZen GameDev: https://youtu.be/LKsyFU0J9Kk — playlist
+  "AETHER-9: O Último Nascimento do Futuro":
+  https://www.youtube.com/playlist?list=PLc1Mjk6h-1pY

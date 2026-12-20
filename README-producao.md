@@ -9,6 +9,8 @@ Nascimento do Futuro*.
 - `episodios/` — material de cada episódio (descrição, legendas, imagens).
 - `imagens/` — folhas visuais da série.
 
-Os vídeos finais ficam fora do Git, publicados no YouTube na playlist
-"AETHER-9: O Último Nascimento do Futuro" e linkados na pasta de cada
-episódio, para manter o repositório leve para quem lê o livro.
+Os vídeos finais ficam fora do Git, publicados no YouTube e linkados na
+pasta de cada episódio, para manter o repositório leve para quem lê o livro.
+
+- 🎬 Playlist da série: https://www.youtube.com/playlist?list=PLc1Mjk6h-1pY
+- ▶️ Episódio piloto: https://youtu.be/LKsyFU0J9Kk
