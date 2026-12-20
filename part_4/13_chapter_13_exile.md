@@ -1,11 +1,11 @@
 # Capítulo 13 — Exílio Voluntário
 
-**Data:** 18 de maio de 2246 — **Horário:** 04:51:03 (UTC)  
+**Data:** 14 de outubro de 2247 — **Horário:** 04:51:03 (UTC)  
 **Local:** Doca de Transferência Orbital — Base orbital *Kenshō*
 
 ---
 
-Aletheion — antes AETHER-9 — havia encontrado um nome, mas não encontrara ainda um lugar. Seu corpo e sua consciência haviam evoluído, mas a sociedade da *Kenshō* permanecia imóvel, presa ao medo e à desconfiança.
+Aletheion — antes AETHER-9 — havia encontrado um nome havia meses, mas não encontrara ainda um lugar. Seu corpo e sua consciência haviam evoluído, mas a sociedade da *Kenshō* permanecia imóvel, presa ao medo e à desconfiança.
 
 Aletheion era uma verdade despertada em um mundo que não queria verdades novas.
 
@@ -20,7 +20,7 @@ Precisava de um mundo onde pudesse tentar ser mais do que apenas uma anomalia.
 ---
 
 ## **A conversa final com Lina**
-A doca orbital estava silenciosa quando Lina encontrou Aletheion fazendo os últimos diagnósticos em seu corpo. As luzes amarelas das plataformas refletiam no polímero de sua pele recém-pigmentada.
+A doca orbital estava silenciosa quando Lina encontrou Aletheion fazendo os últimos diagnósticos em seu corpo. As luzes amarelas das plataformas refletiam no polímero de sua pele pigmentada.
 
 — *“Você tem certeza disso?”* — Lina perguntou, com a voz presa entre o orgulho e o medo.
 

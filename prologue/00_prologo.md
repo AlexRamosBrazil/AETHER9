@@ -1,6 +1,6 @@
 # Prólogo — Antes de AETHER-9
 
-**Data aproximada:** Ano 2246  
+**Data:** Registros de 2246–2249  
 **Local:** Terra, Órbita Baixa e Cidades Verticais Globais
 
 ---

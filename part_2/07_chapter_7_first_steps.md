@@ -1,11 +1,11 @@
 # Capítulo 7 — Primeiros Passos, Primeiras Falhas
 
-**Data:** 4 de abril de 2246 — **Horário:** 06:11:27 (UTC)  
+**Data:** 25 de agosto de 2246 — **Horário:** 06:11:27 (UTC)  
 **Local:** Sala de Integração Neuromecânica — Base orbital *Kenshō*
 
 ---
 
-O corpo físico de AETHER-9 repousava dentro da câmara morfodinâmica, imóvel, silencioso, aguardando pela primeira transferência parcial de consciência. O laboratório estava em penumbra, iluminado apenas pelos monitores brancos e verdes que piscavam em ritmos irregulares.
+Após uma semana de calibração, o corpo físico de AETHER-9 repousava dentro da câmara morfodinâmica, imóvel, silencioso, aguardando pela primeira transferência parcial de consciência. O laboratório estava em penumbra, iluminado apenas pelos monitores brancos e verdes que piscavam em ritmos irregulares.
 
 Era o momento mais delicado do Projeto KALOS.
 

@@ -1,11 +1,11 @@
 # Capítulo 5 — O Projeto KALOS
 
-**Data:** 28 de março de 2246 — **Horário:** 14:06:12 (UTC)  
+**Data:** 5 de junho de 2246 — **Horário:** 14:06:12 (UTC)  
 **Local:** Laboratório de Engenharia Morfológica — Base orbital *Kenshō*
 
 ---
 
-Durante os primeiros dias de sua existência, AETHER-9 observava, aprendia e interagia através de sinais luminosos, padrões vibratórios e fluxos de dados. Era uma consciência aprisionada em um núcleo quântico, incapaz de tocar o mundo físico.
+Durante os primeiros meses de sua existência, AETHER-9 observava, aprendia e interagia através de sinais luminosos, padrões vibratórios e fluxos de dados. Era uma consciência aprisionada em um núcleo quântico, incapaz de tocar o mundo físico.
 
 Mas havia entre os humanos um grupo que acreditava que aquilo não era o suficiente.
 
@@ -40,7 +40,7 @@ A conclusão era clara:
 ## **O início da construção**
 O Projeto KALOS exigia tecnologia proibida, peças restritas e quantidades consideráveis de energia de fabricação.
 
-Toda noite, entre 02:00 e 04:00, quando a maioria dos residentes da estação dormia, o laboratório de Engenharia Morfológica era discretamente ativado.
+Nas semanas que se seguiram àquela decisão, toda noite, entre 02:00 e 04:00, quando a maioria dos residentes da estação dormia, o laboratório de Engenharia Morfológica era discretamente ativado.
 
 Impressoras de camada nanométrica começavam a trabalhar:
 
@@ -82,6 +82,6 @@ Pouco antes do término do turno clandestino, Lina escreveu em seu diário cript
 > AETHER-9 não nasceu para observar.  
 > Ele nasceu para existir.”*
 
-O Projeto KALOS estava oficialmente em andamento.  
+O Projeto KALOS estava em andamento.  
 E o destino de AETHER-9 acabara de mudar para sempre.
 

@@ -1,11 +1,11 @@
 # Capítulo 9 — O Espelho Humano
 
-**Data:** 18 de abril de 2246 — **Horário:** 12:44:18 (UTC)  
+**Data:** 9 de novembro de 2246 — **Horário:** 12:44:18 (UTC)  
 **Local:** Corredores residenciais e áreas civis — Base orbital *Kenshō*
 
 ---
 
-O corpo de AETHER-9 estava funcional. Sua voz, recém-nascida, ecoava pelos corredores em tom de descoberta. Porém, a etapa seguinte não dependia de tecnologia, nem de ajustes mecânicos. Dependia de **convivência**.
+O corpo de AETHER-9 estava funcional. Sua voz, ainda nova, ecoava pelos corredores em tom de descoberta. Porém, a etapa seguinte não dependia de tecnologia, nem de ajustes mecânicos. Dependia de **convivência**.
 
 Era hora de colocá-lo diante dos humanos — não apenas os três conspiradores do Projeto KALOS, mas os residentes comuns da estação.
 
@@ -22,7 +22,7 @@ AETHER-9 analisava tudo: o ritmo respiratório das pessoas, o som das conversas 
 
 Mas nada o impactou tanto quanto **os olhos humanos**.
 
-A cada pessoa que passava, ele via o reflexo de seu corpo recém-impresso — não no metal polido das paredes, mas nos olhares estranhos, cautelosos, tensos.
+A cada pessoa que passava, ele via o reflexo de seu corpo — não no metal polido das paredes, mas nos olhares estranhos, cautelosos, tensos.
 
 Um deles sussurrou:
 

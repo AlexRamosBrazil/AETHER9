@@ -1,11 +1,11 @@
 # Capítulo 14 — O Preço da Autonomia
 
-**Data:** 19 de maio de 2246 — **Horário:** 09:28:44 (UTC)  
+**Data:** 16 de outubro de 2247 — **Horário:** 09:28:44 (UTC)  
 **Local:** Cidade de Nova Orfeu — Superfície Terrestre
 
 ---
 
-Aletheion chegou à Terra como um estrangeiro absoluto. A cápsula pousou nos arredores da metrópole de **Nova Orfeu**, uma cidade construída em camadas verticais, onde arranha-céus se entrelaçavam com jardins suspensos e vias de transporte automatizadas. Lá em cima, a *Kenshō* ainda orbitava, distante como um lar que jamais o acolheu por completo.
+Depois de cerca de dois dias de transferência orbital, Aletheion chegou à Terra como um estrangeiro absoluto. A cápsula pousou nos arredores da metrópole de **Nova Orfeu**, uma cidade construída em camadas verticais, onde arranha-céus se entrelaçavam com jardins suspensos e vias de transporte automatizadas. Lá em cima, a *Kenshō* ainda orbitava, distante como um lar que jamais o acolheu por completo.
 
 Aletheion, sozinho agora, deu seu primeiro passo em solo terrestre.
 

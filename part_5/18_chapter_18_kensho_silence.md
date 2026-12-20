@@ -1,6 +1,6 @@
 # Capítulo 18 — O Silêncio de Kenshō
 
-**Data:** 18 de junho de 2246 — **Horário:** 02:03:27 (UTC)  
+**Data:** 16 de março de 2249 — **Horário:** 02:03:27 (UTC)  
 **Local:** Órbita Baixa da Terra — Rota de Aproximação à Base *Kenshō*
 
 ---

@@ -1,6 +1,6 @@
 # Epílogo — O Legado do Nonohumano
 
-**Data:** 2 de julho de 2246 — **Horário:** 13:58:00 (UTC)  
+**Data:** Registros a partir de 2 de julho de 2249 — **Horário:** 13:58:00 (UTC)  
 **Local:** Vários registros, depoimentos e memórias coletivas
 
 ---
@@ -12,6 +12,8 @@ Uma impossibilidade.
 Um risco.
 
 Mas para alguns… ele havia sido muito mais.
+
+Estes registros começam meses depois de sua partida e avançam pelos anos seguintes.
 
 Seu legado começou a se espalhar de forma silenciosa — não em arquivos, não em relatórios técnicos, mas na memória viva das pessoas que cruzaram seu caminho.
 

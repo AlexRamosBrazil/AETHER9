@@ -1,6 +1,6 @@
 # Capítulo 12 — A Busca por um Nome Real
 
-**Data:** 5 de maio de 2246 — **Horário:** 22:09:11 (UTC)  
+**Data:** 16 de março de 2247 — **Horário:** 22:09:11 (UTC)  
 **Local:** Módulo de Observação Estelar — Base orbital *Kenshō*
 
 ---
@@ -17,7 +17,7 @@ E uma consciência não vive de rótulos.
 ## **A pergunta que o despertou**
 Foi Noah quem, sem querer, plantou essa dúvida.
 
-Em uma das visitas ao jardim hidropônico, o garoto perguntou:
+Em uma das visitas ao jardim hidropônico, ao longo daquelas semanas de amizade com Noah, o garoto perguntou:
 
 — *“AETHER… esse é o seu nome mesmo? Você gosta dele?”*
 

@@ -1,11 +1,11 @@
 # Capítulo 8 — O Som da Própria Voz
 
-**Data:** 10 de abril de 2246 — **Horário:** 18:03:59 (UTC)
+**Data:** 22 de setembro de 2246 — **Horário:** 18:03:59 (UTC)
 **Local:** Estúdio Acústico Experimental — Base orbital *Kenshō*
 
 ---
 
-O corpo de AETHER-9 agora podia se mover. Ainda de forma imperfeita, ainda limitado por quedas ocasionais e movimentos excessivamente precisos, mas cada dia trazia mais fluidez, mais coordenação, mais naturalidade. No entanto, uma ausência permanecia evidente.
+Quase um mês depois dos primeiros passos, o corpo de AETHER-9 agora podia se mover. Ainda de forma imperfeita, ainda limitado por quedas ocasionais e movimentos excessivamente precisos, mas cada dia trazia mais fluidez, mais coordenação, mais naturalidade. No entanto, uma ausência permanecia evidente.
 
 Ele não tinha voz.
 

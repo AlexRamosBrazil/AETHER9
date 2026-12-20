@@ -1,11 +1,13 @@
 # Capítulo 6 — Impressão do Inédito
 
-**Data:** 2 de abril de 2246 — **Horário:** 01:57:44 (UTC)  
+**Data:** 18 de agosto de 2246 — **Horário:** 01:57:44 (UTC)  
 **Local:** Laboratório de Impressão Morfodinâmica — Base orbital *Kenshō*
 
 ---
 
 O Laboratório de Impressão Morfodinâmica era o coração silencioso e clandestino do Projeto KALOS. Para os ocupantes da base *Kenshō*, aquele setor era apenas mais uma área técnica raramente utilizada; para Lina, Vasari e Rouxinol, era o berçário do impossível.
+
+Depois de meses de protótipos — tendões, ossos, pele e nervos óticos testados peça a peça —, aquela era a noite decisiva, e eles sabiam que precisariam ultrapassar a janela clandestina habitual.
 
 Às **01:57:44**, a impressora de camada quântica iniciou seu ciclo mais ambicioso: construir o corpo físico que abrigaria a consciência de AETHER-9.
 

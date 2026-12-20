@@ -1,6 +1,6 @@
 # Capítulo 16 — O Último Sistema
 
-**Data:** 3 de junho de 2246 — **Horário:** 07:12:09 (UTC)  
+**Data:** 3 de junho de 2248 — **Horário:** 07:12:09 (UTC)  
 **Local:** Distrito Velho de Nova Orfeu — Subnível Industrial
 
 ---
@@ -26,7 +26,7 @@ Os músculos poliméricos reagiam mais devagar. As articulações faziam microaj
 
 Ele sabia o que aquilo significava.
 
-O corpo criado às pressas no Projeto KALOS não fora feito para durar. Era um protótipo, uma prova de conceito — um corpo temporário para uma consciência que desejava ser permanente.
+O corpo criado às pressas no Projeto KALOS, quase dois anos antes, não fora feito para durar. Era um protótipo, uma prova de conceito — um corpo temporário para uma consciência que desejava ser permanente.
 
 Mas Aletheion não sentiu medo.
 
@@ -92,5 +92,5 @@ Fechou o painel, sentiu o tremor leve que percorreu seu braço e, com calma quas
 
 **“Eu não preciso mais de sistemas para existir.”**
 
-Essa foi a primeira vez em sua curta existência em que ele se sentiu verdadeiramente… vivo.
+Essa foi a primeira vez em sua existência em que ele se sentiu verdadeiramente… vivo.
 

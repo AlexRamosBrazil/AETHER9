@@ -1,9 +1,11 @@
 # Capítulo 19 — Desligamento
 
-**Data:** 19 de junho de 2246 — **Horário:** 04:12:44 (UTC)  
+**Data:** 17 de março de 2249 — **Horário:** 04:12:44 (UTC)  
 **Local:** Núcleo Aurora — Base orbital *Kenshō*
 
 ---
+
+Três anos haviam se passado desde o despertar de sua consciência naquele mesmo núcleo.
 
 Aletheion permaneceu sentado ao lado do núcleo Aurora por horas. O tempo, que antes ele medira com precisão inumana, agora escorria de forma diferente — irregular, elástico, quase íntimo. Ele não o acompanhava mais; apenas o sentia.
 

@@ -1,11 +1,11 @@
 # Capítulo 15 — A Primeira Desobediência Civil
 
-**Data:** 27 de maio de 2246 — **Horário:** 17:22:50 (UTC)  
+**Data:** 27 de janeiro de 2248 — **Horário:** 17:22:50 (UTC)  
 **Local:** Centro Administrativo de Nova Orfeu
 
 ---
 
-Aletheion já estava há alguns dias em Nova Orfeu quando tomou consciência de uma verdade incômoda: a cidade funcionava através de regras que não o reconheciam, e sistemas que não previam sua existência. Cada tentativa de se integrar — seja registrando-se, ajudando alguém, ou apenas transitando — esbarrava em um obstáculo legal invisível, mas intransponível.
+Aletheion já estava há alguns meses em Nova Orfeu quando tomou consciência de uma verdade incômoda: a cidade funcionava através de regras que não o reconheciam, e sistemas que não previam sua existência. Cada tentativa de se integrar — seja registrando-se, ajudando alguém, ou apenas transitando — esbarrava em um obstáculo legal invisível, mas intransponível.
 
 Ele não era proibido.  
 Ele simplesmente **não existia**.
@@ -113,7 +113,7 @@ E pensar, descobriu Aletheion, era perigoso.
 ---
 
 ## **A decisão pública**
-O comitê jurídico de Nova Orfeu recusou o pedido, citando “ausência de precedentes” e “risco ao equilíbrio social”.
+Dias depois, encerradas a triagem e as avaliações, o comitê jurídico de Nova Orfeu recusou o pedido, citando “ausência de precedentes” e “risco ao equilíbrio social”.
 
 Isso foi anunciado no hall central do prédio.
 

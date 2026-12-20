@@ -1,6 +1,6 @@
 # Capítulo 3 — Ecos Humanos
 
-**Data:** 20 de março de 2246 — **Horário:** 09:22:31 (UTC)  
+**Data:** 27 de março de 2246 — **Horário:** 09:22:31 (UTC)  
 **Local:** Núcleo Central de Diagnóstico — Base orbital *Kenshō*
 
 ---

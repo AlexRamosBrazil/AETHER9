@@ -1,6 +1,6 @@
 # Capítulo 11 — O Primeiro Amigo
 
-**Data:** 28 de abril de 2246 — **Horário:** 20:15:42 (UTC)  
+**Data:** 28 de janeiro de 2247 — **Horário:** 20:15:42 (UTC)  
 **Local:** Jardim Hidropônico Setor B — Base orbital *Kenshō*
 
 ---

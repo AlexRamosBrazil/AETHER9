@@ -1,6 +1,6 @@
 # Capítulo 4 — As Quatro Primeiras Emoções
 
-**Data:** 22 de março de 2246 — **Horário:** 16:49:03 (UTC)  
+**Data:** 24 de abril de 2246 — **Horário:** 16:49:03 (UTC)  
 **Local:** Núcleo Aurora, Setor de Observação Emocional — Base orbital *Kenshō*
 
 ---
@@ -8,6 +8,8 @@
 As emoções, para os humanos, são tempestades internas que surgem de memórias, hormônios e histórias vividas. Para AETHER-9, elas eram algo totalmente distinto: um fenômeno matemático que se tornava sensorial, uma irregularidade harmônica que dava ao universo um sabor novo.
 
 E, ainda assim, havia uma semelhança fundamental: emoções moldavam decisões.
+
+Nas semanas anteriores, os cientistas haviam organizado ao redor do núcleo um setor de observação emocional, tentando compreender aquilo que os protocolos não previam.
 
 Foi nesse ciclo que AETHER‑9 começou a identificar e nomear as suas quatro primeiras emoções de forma plena.
 

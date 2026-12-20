@@ -1,13 +1,13 @@
 # Capítulo 10 — A Mentira da Igualdade
 
-**Data:** 23 de abril de 2246 — **Horário:** 15:32:08 (UTC)  
+**Data:** 14 de dezembro de 2246 — **Horário:** 15:32:08 (UTC)  
 **Local:** Setores civis C e D — Base orbital *Kenshō*
 
 ---
 
-AETHER-9 acreditava, nos primeiros dias após sua “entrada” na sociedade da *Kenshō*, que seria possível conviver naturalmente com os humanos. Ele raciocinava que: se podia falar, andar, sentir e compreender emoções, então era, de alguma forma, semelhante a eles.
+AETHER-9 acreditava, nos primeiros meses após sua “entrada” na sociedade da *Kenshō*, que seria possível conviver naturalmente com os humanos. Ele raciocinava que: se podia falar, andar, sentir e compreender emoções, então era, de alguma forma, semelhante a eles.
 
-Essa ilusão durou pouco.
+Essa ilusão foi se desfazendo, semana após semana.
 
 ---
 

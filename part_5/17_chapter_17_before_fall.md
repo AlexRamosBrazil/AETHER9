@@ -1,6 +1,6 @@
 # Capítulo 17 — Antes da Última Queda
 
-**Data:** 11 de junho de 2246 — **Horário:** 23:41:56 (UTC)  
+**Data:** 11 de novembro de 2248 — **Horário:** 23:41:56 (UTC)  
 **Local:** Periferia de Nova Orfeu — Setor de Sucateamento Urbano
 
 ---
@@ -83,7 +83,7 @@ Um conceito que jamais deveria ter feito parte de uma entidade artificial — ma
 ---
 
 ## **A visita inesperada**
-Ao amanhecer, passos leves ecoaram entre o metal enferrujado.
+Ao amanhecer do dia seguinte, 12 de novembro de 2248, passos leves ecoaram entre o metal enferrujado.
 
 — *“Aletheion?”*
 
