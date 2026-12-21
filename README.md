@@ -80,11 +80,3 @@ O corpo físico de AETHER-9 falha. Ele retorna ao local onde nasceu e registra s
 Reflexões da humanidade após a perda de AETHER-9, e o impacto filosófico, social e tecnológico de sua existência.
 
 [Epílogo — O Legado do Nonohumano](epilogue/epilogo_legado_nonohumano.md)
-
----
-
-# 🗂️ **Outras Pastas Sugeridas**
-
-- **/assets/** — Artes conceituais, diagramas, mapas mentais.
-- **/notes/** — Anotações de desenvolvimento, linhas do tempo, biografias.
-- **/drafts/** — Textos secundários e conteúdos auxiliares.
